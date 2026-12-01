@@ -1,37 +1,5 @@
 [
   {
-    "date": "2026-04-29",
-    "game_dt": "2026-05-01T01:30Z",
-    "home_abbr": "MIN",
-    "away_abbr": "DEN",
-    "pick": "MIN",
-    "home_prob": 0.5352,
-    "confidence": 54,
-    "correct": null
-  },
-  {
-    "date": "2026-04-30",
-    "game_dt": "2026-04-30T23:00Z",
-    "home_abbr": "ATL",
-    "away_abbr": "NYK",
-    "pick": "NYK",
-    "home_prob": 0.4025,
-    "confidence": 60,
-    "correct": true,
-    "actual_winner": "NYK"
-  },
-  {
-    "date": "2026-04-30",
-    "game_dt": "2026-05-01T00:00Z",
-    "home_abbr": "PHI",
-    "away_abbr": "BOS",
-    "pick": "BOS",
-    "home_prob": 0.3994,
-    "confidence": 60,
-    "correct": false,
-    "actual_winner": "PHI"
-  },
-  {
     "date": "2026-04-30",
     "game_dt": "2026-05-01T01:30Z",
     "home_abbr": "MIN",
@@ -5266,7 +5234,8 @@
     "pick": "CLE",
     "home_prob": 0.5978,
     "confidence": 60,
-    "correct": null
+    "correct": false,
+    "actual_winner": "MIA"
   },
   {
     "date": "2026-11-29",
@@ -5276,7 +5245,8 @@
     "pick": "LAL",
     "home_prob": 0.3521,
     "confidence": 65,
-    "correct": null
+    "correct": true,
+    "actual_winner": "LAL"
   },
   {
     "date": "2026-11-29",
@@ -5286,7 +5256,8 @@
     "pick": "SAS",
     "home_prob": 0.5527,
     "confidence": 55,
-    "correct": null
+    "correct": true,
+    "actual_winner": "SAS"
   },
   {
     "date": "2026-11-29",
@@ -5296,7 +5267,8 @@
     "pick": "PHX",
     "home_prob": 0.374,
     "confidence": 63,
-    "correct": null
+    "correct": false,
+    "actual_winner": "UTA"
   },
   {
     "date": "2026-11-29",
@@ -5306,7 +5278,8 @@
     "pick": "DET",
     "home_prob": 0.6812,
     "confidence": 68,
-    "correct": null
+    "correct": false,
+    "actual_winner": "ORL"
   },
   {
     "date": "2026-11-29",
@@ -5316,7 +5289,8 @@
     "pick": "NYK",
     "home_prob": 0.5027,
     "confidence": 50,
-    "correct": null
+    "correct": false,
+    "actual_winner": "ATL"
   },
   {
     "date": "2026-11-29",
@@ -5326,7 +5300,8 @@
     "pick": "DEN",
     "home_prob": 0.3839,
     "confidence": 62,
-    "correct": null
+    "correct": false,
+    "actual_winner": "TOR"
   },
   {
     "date": "2026-11-29",
@@ -5336,7 +5311,8 @@
     "pick": "POR",
     "home_prob": 0.6701,
     "confidence": 67,
-    "correct": null
+    "correct": true,
+    "actual_winner": "POR"
   },
   {
     "date": "2026-11-29",
@@ -5346,7 +5322,8 @@
     "pick": "GSW",
     "home_prob": 0.5424,
     "confidence": 54,
-    "correct": null
+    "correct": true,
+    "actual_winner": "GSW"
   },
   {
     "date": "2026-11-29",
@@ -5356,6 +5333,37 @@
     "pick": "MIN",
     "home_prob": 0.4059,
     "confidence": 59,
+    "correct": true,
+    "actual_winner": "MIN"
+  },
+  {
+    "date": "2026-12-01",
+    "game_dt": "2026-12-01T01:00:00Z",
+    "home_abbr": "DAL",
+    "away_abbr": "BOS",
+    "pick": "BOS",
+    "home_prob": 0.4659,
+    "confidence": 53,
+    "correct": null
+  },
+  {
+    "date": "2026-12-01",
+    "game_dt": "2026-12-01T01:00:00Z",
+    "home_abbr": "MIL",
+    "away_abbr": "SAS",
+    "pick": "SAS",
+    "home_prob": 0.278,
+    "confidence": 72,
+    "correct": null
+  },
+  {
+    "date": "2026-12-01",
+    "game_dt": "2026-12-01T03:00:00Z",
+    "home_abbr": "SAC",
+    "away_abbr": "NOP",
+    "pick": "NOP",
+    "home_prob": 0.4957,
+    "confidence": 50,
     "correct": null
   }
 ]
