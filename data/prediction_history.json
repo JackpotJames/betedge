@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-05-08",
-    "game_dt": "2026-05-10T00:30Z",
-    "home_abbr": "LAL",
-    "away_abbr": "OKC",
-    "pick": "OKC",
-    "home_prob": 0.3463,
-    "confidence": 65,
-    "correct": null
-  },
-  {
-    "date": "2026-05-09",
-    "game_dt": "2026-05-09T19:00Z",
-    "home_abbr": "CLE",
-    "away_abbr": "DET",
-    "pick": "DET",
-    "home_prob": 0.4344,
-    "confidence": 57,
-    "correct": false,
-    "actual_winner": "CLE"
-  },
-  {
     "date": "2026-05-09",
     "game_dt": "2026-05-10T00:30Z",
     "home_abbr": "LAL",
@@ -5307,7 +5286,8 @@
     "pick": "HOU",
     "home_prob": 0.6476,
     "confidence": 65,
-    "correct": null
+    "correct": true,
+    "actual_winner": "HOU"
   },
   {
     "date": "2026-12-06",
@@ -5317,7 +5297,8 @@
     "pick": "MIL",
     "home_prob": 0.4452,
     "confidence": 55,
-    "correct": null
+    "correct": false,
+    "actual_winner": "UTA"
   },
   {
     "date": "2026-12-06",
@@ -5327,7 +5308,8 @@
     "pick": "CLE",
     "home_prob": 0.5192,
     "confidence": 52,
-    "correct": null
+    "correct": false,
+    "actual_winner": "ORL"
   },
   {
     "date": "2026-12-06",
@@ -5337,7 +5319,8 @@
     "pick": "NYK",
     "home_prob": 0.7063,
     "confidence": 71,
-    "correct": null
+    "correct": false,
+    "actual_winner": "WAS"
   },
   {
     "date": "2026-12-06",
@@ -5347,7 +5330,8 @@
     "pick": "MIN",
     "home_prob": 0.615,
     "confidence": 62,
-    "correct": null
+    "correct": true,
+    "actual_winner": "MIN"
   },
   {
     "date": "2026-12-06",
@@ -5357,7 +5341,8 @@
     "pick": "LAL",
     "home_prob": 0.4403,
     "confidence": 56,
-    "correct": null
+    "correct": true,
+    "actual_winner": "LAL"
   },
   {
     "date": "2026-12-06",
@@ -5367,6 +5352,27 @@
     "pick": "DEN",
     "home_prob": 0.6871,
     "confidence": 69,
+    "correct": true,
+    "actual_winner": "DEN"
+  },
+  {
+    "date": "2026-12-08",
+    "game_dt": "2026-12-09T00:00Z",
+    "home_abbr": "ATL",
+    "away_abbr": "BOS",
+    "pick": "ATL",
+    "home_prob": 0.5055,
+    "confidence": 51,
+    "correct": null
+  },
+  {
+    "date": "2026-12-08",
+    "game_dt": "2026-12-09T02:30Z",
+    "home_abbr": "MEM",
+    "away_abbr": "SAS",
+    "pick": "SAS",
+    "home_prob": 0.2945,
+    "confidence": 71,
     "correct": null
   }
 ]
