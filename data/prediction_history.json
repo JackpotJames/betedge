@@ -1,161 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-25T23:00Z",
-    "home_abbr": "NYK",
-    "away_abbr": "ORL",
-    "pick": "NYK",
-    "home_prob": 0.564,
-    "confidence": 56,
-    "correct": false,
-    "actual_winner": "ORL"
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-25T23:00Z",
-    "home_abbr": "MIN",
-    "away_abbr": "TOR",
-    "pick": "TOR",
-    "home_prob": 0.4677,
-    "confidence": 53,
-    "correct": false,
-    "actual_winner": "MIN"
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-25T23:00Z",
-    "home_abbr": "OKC",
-    "away_abbr": "LAC",
-    "pick": "OKC",
-    "home_prob": 0.6891,
-    "confidence": 69,
-    "correct": true,
-    "actual_winner": "OKC"
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-25T23:30Z",
-    "home_abbr": "PHI",
-    "away_abbr": "DET",
-    "pick": "DET",
-    "home_prob": 0.3736,
-    "confidence": 63,
-    "correct": true,
-    "actual_winner": "DET"
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-26T01:00Z",
-    "home_abbr": "SAC",
-    "away_abbr": "MEM",
-    "pick": "MEM",
-    "home_prob": 0.3623,
-    "confidence": 64,
-    "correct": true,
-    "actual_winner": "MEM"
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-26T23:00Z",
-    "home_abbr": "CHA",
-    "away_abbr": "WAS",
-    "pick": "CHA",
-    "home_prob": 0.6181,
-    "confidence": 62,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-26T23:00Z",
-    "home_abbr": "CLE",
-    "away_abbr": "MIN",
-    "pick": "MIN",
-    "home_prob": 0.3855,
-    "confidence": 61,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-26T23:30Z",
-    "home_abbr": "BOS",
-    "away_abbr": "CHI",
-    "pick": "BOS",
-    "home_prob": 0.7079,
-    "confidence": 71,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-26T23:30Z",
-    "home_abbr": "MIA",
-    "away_abbr": "DAL",
-    "pick": "DAL",
-    "home_prob": 0.46,
-    "confidence": 54,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-27T00:00Z",
-    "home_abbr": "MIL",
-    "away_abbr": "IND",
-    "pick": "IND",
-    "home_prob": 0.3379,
-    "confidence": 66,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-27T00:00Z",
-    "home_abbr": "OKC",
-    "away_abbr": "PHX",
-    "pick": "OKC",
-    "home_prob": 0.7594,
-    "confidence": 76,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-27T00:30Z",
-    "home_abbr": "HOU",
-    "away_abbr": "ATL",
-    "pick": "HOU",
-    "home_prob": 0.5896,
-    "confidence": 59,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-27T01:00Z",
-    "home_abbr": "UTA",
-    "away_abbr": "MEM",
-    "pick": "MEM",
-    "home_prob": 0.4205,
-    "confidence": 58,
-    "correct": null
-  },
-  {
-    "date": "2026-10-25",
-    "game_dt": "2026-10-27T02:00Z",
-    "home_abbr": "DEN",
-    "away_abbr": "GSW",
-    "pick": "DEN",
-    "home_prob": 0.7153,
-    "confidence": 72,
-    "correct": null
-  },
-  {
-    "date": "2026-10-26",
-    "game_dt": "2026-10-26T23:00:00Z",
-    "home_abbr": "CHA",
-    "away_abbr": "WAS",
-    "pick": "CHA",
-    "home_prob": 0.6181,
-    "confidence": 62,
-    "correct": true,
-    "actual_winner": "CHA"
-  },
-  {
     "date": "2026-10-26",
     "game_dt": "2026-10-26T23:00:00Z",
     "home_abbr": "CLE",
@@ -5368,7 +5212,8 @@
     "pick": "TOR",
     "home_prob": 0.3641,
     "confidence": 64,
-    "correct": null
+    "correct": false,
+    "actual_winner": "WAS"
   },
   {
     "date": "2026-12-22",
@@ -5378,7 +5223,8 @@
     "pick": "DET",
     "home_prob": 0.471,
     "confidence": 53,
-    "correct": null
+    "correct": true,
+    "actual_winner": "DET"
   },
   {
     "date": "2026-12-22",
@@ -5388,6 +5234,157 @@
     "pick": "GSW",
     "home_prob": 0.5007,
     "confidence": 50,
+    "correct": false,
+    "actual_winner": "DAL"
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:00:00Z",
+    "home_abbr": "ATL",
+    "away_abbr": "DET",
+    "pick": "ATL",
+    "home_prob": 0.5148,
+    "confidence": 51,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:00:00Z",
+    "home_abbr": "ORL",
+    "away_abbr": "CHA",
+    "pick": "ORL",
+    "home_prob": 0.5037,
+    "confidence": 50,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:00:00Z",
+    "home_abbr": "WAS",
+    "away_abbr": "CLE",
+    "pick": "CLE",
+    "home_prob": 0.3162,
+    "confidence": 68,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:30:00Z",
+    "home_abbr": "BOS",
+    "away_abbr": "POR",
+    "pick": "BOS",
+    "home_prob": 0.5774,
+    "confidence": 58,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:30:00Z",
+    "home_abbr": "BKN",
+    "away_abbr": "SAS",
+    "pick": "SAS",
+    "home_prob": 0.2491,
+    "confidence": 75,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:30:00Z",
+    "home_abbr": "MIA",
+    "away_abbr": "CHI",
+    "pick": "MIA",
+    "home_prob": 0.6215,
+    "confidence": 62,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:30:00Z",
+    "home_abbr": "NYK",
+    "away_abbr": "UTA",
+    "pick": "NYK",
+    "home_prob": 0.6663,
+    "confidence": 67,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T00:30:00Z",
+    "home_abbr": "PHI",
+    "away_abbr": "HOU",
+    "pick": "HOU",
+    "home_prob": 0.4098,
+    "confidence": 59,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T01:00:00Z",
+    "home_abbr": "MEM",
+    "away_abbr": "TOR",
+    "pick": "TOR",
+    "home_prob": 0.4726,
+    "confidence": 53,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T01:00:00Z",
+    "home_abbr": "MIL",
+    "away_abbr": "MIN",
+    "pick": "MIN",
+    "home_prob": 0.3322,
+    "confidence": 67,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T01:00:00Z",
+    "home_abbr": "NOP",
+    "away_abbr": "OKC",
+    "pick": "OKC",
+    "home_prob": 0.3648,
+    "confidence": 64,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T02:00:00Z",
+    "home_abbr": "PHX",
+    "away_abbr": "IND",
+    "pick": "PHX",
+    "home_prob": 0.5476,
+    "confidence": 55,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T03:00:00Z",
+    "home_abbr": "LAL",
+    "away_abbr": "DEN",
+    "pick": "LAL",
+    "home_prob": 0.538,
+    "confidence": 54,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T03:00:00Z",
+    "home_abbr": "SAC",
+    "away_abbr": "DAL",
+    "pick": "DAL",
+    "home_prob": 0.4554,
+    "confidence": 54,
+    "correct": null
+  },
+  {
+    "date": "2026-12-23",
+    "game_dt": "2026-12-24T03:30:00Z",
+    "home_abbr": "LAC",
+    "away_abbr": "GSW",
+    "pick": "GSW",
+    "home_prob": 0.4887,
+    "confidence": 51,
     "correct": null
   }
 ]
