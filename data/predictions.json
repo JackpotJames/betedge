@@ -1,73 +1,10 @@
 {
-  "date": "2026-12-24",
-  "updated": "18:14",
+  "date": "2026-12-25",
+  "updated": "18:15",
   "games": [
     {
-      "id": "nba_20261224_NYK_SAS",
-      "date": "2026-12-24",
-      "time": "19:00",
-      "home": {
-        "name": "New York Knicks",
-        "abbr": "NYK",
-        "record": "15-15",
-        "win_pct": 0.5,
-        "home_record": "7-7",
-        "away_record": "8-8",
-        "last10": "3-7",
-        "offensive_rating": 109.2,
-        "defensive_rating": 107.3,
-        "net_rating": 1.9,
-        "efg": 0.57,
-        "pace": 94.1,
-        "rest_days": 0,
-        "back_to_back": true,
-        "injuries": [],
-        "data_source": "espn"
-      },
-      "away": {
-        "name": "San Antonio Spurs",
-        "abbr": "SAS",
-        "record": "26-6",
-        "win_pct": 0.812,
-        "home_record": "12-4",
-        "away_record": "14-2",
-        "last10": "9-1",
-        "offensive_rating": 115.6,
-        "defensive_rating": 105.7,
-        "net_rating": 9.9,
-        "efg": 0.57,
-        "pace": 101.7,
-        "rest_days": 0,
-        "back_to_back": true,
-        "injuries": [],
-        "data_source": "espn"
-      },
-      "prediction": {
-        "home_win_prob": 0.3961,
-        "away_win_prob": 0.6039,
-        "model_pick": "SAS",
-        "confidence": 60,
-        "book_home_prob": null,
-        "book_away_prob": null,
-        "home_odds": null,
-        "away_odds": null,
-        "home_ev": 0,
-        "away_ev": 0,
-        "kelly_fraction": 0,
-        "value_bet": false,
-        "key_factors": [
-          "SAS bessere Saisonbilanz (81.2% vs 50.0%)",
-          "NYK spielt Back-to-Back",
-          "SAS spielt Back-to-Back",
-          "SAS in besserer Form (L10: 9-1)"
-        ],
-        "odds_source": "Keine Quoten",
-        "model_version": 6
-      }
-    },
-    {
-      "id": "nba_20261224_BOS_MIA",
-      "date": "2026-12-24",
+      "id": "nba_20261225_BOS_MIA",
+      "date": "2026-12-25",
       "time": "21:30",
       "home": {
         "name": "Boston Celtics",
@@ -82,8 +19,8 @@
         "net_rating": 9.1,
         "efg": 0.581,
         "pace": 98.4,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -100,8 +37,8 @@
         "net_rating": 1.7,
         "efg": 0.586,
         "pace": 103.4,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -119,8 +56,6 @@
         "kelly_fraction": 0,
         "value_bet": false,
         "key_factors": [
-          "BOS spielt Back-to-Back",
-          "MIA spielt Back-to-Back",
           "BOS in besserer Form (L10: 10-0)"
         ],
         "odds_source": "Keine Quoten",
@@ -128,8 +63,8 @@
       }
     },
     {
-      "id": "nba_20261224_LAL_PHI",
-      "date": "2026-12-24",
+      "id": "nba_20261225_LAL_PHI",
+      "date": "2026-12-25",
       "time": "00:00",
       "home": {
         "name": "Los Angeles Lakers",
@@ -144,8 +79,8 @@
         "net_rating": 4.7,
         "efg": 0.586,
         "pace": 98.7,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -162,8 +97,8 @@
         "net_rating": -2.1,
         "efg": 0.533,
         "pace": 102.3,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -183,8 +118,6 @@
         "key_factors": [
           "LAL bessere Saisonbilanz (76.7% vs 63.3%)",
           "LAL bessere Wurfeffizienz (eFG%)",
-          "LAL spielt Back-to-Back",
-          "PHI spielt Back-to-Back",
           "LAL in besserer Form (L10: 7-3)"
         ],
         "odds_source": "Keine Quoten",
@@ -192,8 +125,8 @@
       }
     },
     {
-      "id": "nba_20261224_MIN_OKC",
-      "date": "2026-12-24",
+      "id": "nba_20261225_MIN_OKC",
+      "date": "2026-12-25",
       "time": "03:00",
       "home": {
         "name": "Minnesota Timberwolves",
@@ -208,8 +141,8 @@
         "net_rating": 7.1,
         "efg": 0.551,
         "pace": 103.5,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -226,8 +159,8 @@
         "net_rating": 2.4,
         "efg": 0.579,
         "pace": 101.7,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -246,17 +179,15 @@
         "value_bet": false,
         "key_factors": [
           "MIN bessere Saisonbilanz (67.7% vs 53.3%)",
-          "OKC bessere Wurfeffizienz (eFG%)",
-          "MIN spielt Back-to-Back",
-          "OKC spielt Back-to-Back"
+          "OKC bessere Wurfeffizienz (eFG%)"
         ],
         "odds_source": "Keine Quoten",
         "model_version": 6
       }
     },
     {
-      "id": "nba_20261224_GSW_DEN",
-      "date": "2026-12-24",
+      "id": "nba_20261225_GSW_DEN",
+      "date": "2026-12-25",
       "time": "05:30",
       "home": {
         "name": "Golden State Warriors",
@@ -271,8 +202,8 @@
         "net_rating": -0.5,
         "efg": 0.55,
         "pace": 99.5,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -289,8 +220,8 @@
         "net_rating": 1.2,
         "efg": 0.6,
         "pace": 103.2,
-        "rest_days": 0,
-        "back_to_back": true,
+        "rest_days": 1,
+        "back_to_back": false,
         "injuries": [],
         "data_source": "espn"
       },
@@ -308,9 +239,7 @@
         "kelly_fraction": 0,
         "value_bet": false,
         "key_factors": [
-          "DEN bessere Wurfeffizienz (eFG%)",
-          "GSW spielt Back-to-Back",
-          "DEN spielt Back-to-Back"
+          "DEN bessere Wurfeffizienz (eFG%)"
         ],
         "odds_source": "Keine Quoten",
         "model_version": 6
@@ -321,7 +250,7 @@
   "value_count": 0,
   "message": "Heute keine Value Bets gefunden.",
   "accuracy": "63.0%",
-  "avg_confidence": 58,
+  "avg_confidence": 57,
   "total_predictions": 100,
   "model_version": 6,
   "data_sources": {

@@ -1,49 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "game_dt": "2026-10-27T00:30:00Z",
-    "home_abbr": "HOU",
-    "away_abbr": "ATL",
-    "pick": "HOU",
-    "home_prob": 0.5896,
-    "confidence": 59,
-    "correct": true,
-    "actual_winner": "HOU"
-  },
-  {
-    "date": "2026-10-26",
-    "game_dt": "2026-10-27T01:00:00Z",
-    "home_abbr": "UTA",
-    "away_abbr": "MEM",
-    "pick": "MEM",
-    "home_prob": 0.3803,
-    "confidence": 62,
-    "correct": true,
-    "actual_winner": "MEM"
-  },
-  {
-    "date": "2026-10-26",
-    "game_dt": "2026-10-27T02:00:00Z",
-    "home_abbr": "DEN",
-    "away_abbr": "GSW",
-    "pick": "DEN",
-    "home_prob": 0.7153,
-    "confidence": 72,
-    "correct": false,
-    "actual_winner": "GSW"
-  },
-  {
-    "date": "2026-10-27",
-    "game_dt": "2026-10-27T23:30:00Z",
-    "home_abbr": "BOS",
-    "away_abbr": "BKN",
-    "pick": "BOS",
-    "home_prob": 0.7228,
-    "confidence": 72,
-    "correct": true,
-    "actual_winner": "BOS"
-  },
-  {
     "date": "2026-10-27",
     "game_dt": "2026-10-28T00:00:00Z",
     "home_abbr": "NYK",
@@ -5390,6 +5346,46 @@
   {
     "date": "2026-12-24",
     "game_dt": "2026-12-26T03:30Z",
+    "home_abbr": "GSW",
+    "away_abbr": "DEN",
+    "pick": "DEN",
+    "home_prob": 0.3787,
+    "confidence": 62,
+    "correct": null
+  },
+  {
+    "date": "2026-12-25",
+    "game_dt": "2026-12-25T19:30:00Z",
+    "home_abbr": "BOS",
+    "away_abbr": "MIA",
+    "pick": "BOS",
+    "home_prob": 0.5885,
+    "confidence": 59,
+    "correct": null
+  },
+  {
+    "date": "2026-12-25",
+    "game_dt": "2026-12-25T22:00:00Z",
+    "home_abbr": "LAL",
+    "away_abbr": "PHI",
+    "pick": "LAL",
+    "home_prob": 0.5947,
+    "confidence": 59,
+    "correct": null
+  },
+  {
+    "date": "2026-12-25",
+    "game_dt": "2026-12-26T01:00:00Z",
+    "home_abbr": "MIN",
+    "away_abbr": "OKC",
+    "pick": "OKC",
+    "home_prob": 0.4869,
+    "confidence": 51,
+    "correct": null
+  },
+  {
+    "date": "2026-12-25",
+    "game_dt": "2026-12-26T03:30:00Z",
     "home_abbr": "GSW",
     "away_abbr": "DEN",
     "pick": "DEN",
